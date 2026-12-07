@@ -1,7 +1,7 @@
 {
-  "check_date": "2026-11-30T20:53:09.605536+00:00",
-  "total_jobs_found": 820,
-  "matching_jobs": 103,
+  "check_date": "2026-12-07T21:28:20.911475+00:00",
+  "total_jobs_found": 816,
+  "matching_jobs": 107,
   "results": [
     {
       "title": "Machine Learning & C# Softwareentwickler (w/m/d)",
@@ -37,7 +37,7 @@
       "salary_min": null,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Softwareentwickler C# .NET (w/m/d)",
@@ -73,7 +73,7 @@
       "salary_min": 41000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Full Stack Developer",
@@ -108,7 +108,7 @@
       "salary_min": 49468.37,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Software Developer:in \u2013 Fokus AI (w/m/d)",
@@ -145,7 +145,7 @@
       "salary_min": 51000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Master's Theses \"Machine Learning and Artificial Intelligence for Cyber Security\"",
@@ -182,7 +182,7 @@
       "salary_min": 1379.6,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "PhD/Doktorand:innen-Stelle im Bereich KI-gest\u00fctzte Softwaremodernisierung und Rust (m/w/d)",
@@ -215,9 +215,9 @@
       "location_weight": 5,
       "salary_text": "Vollzeit + | Keine Angaben | 51.000\u20ac bis 60.000\u20ac p",
       "salary_min": 51000,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-11-30T20:53:09.604215+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Entwicklungsingenieur Embedded Software Testing (m/w/d)",
@@ -259,7 +259,7 @@
       "salary_min": 51000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Software Engineer \u2013 Content Services (w/m/d)",
@@ -293,7 +293,7 @@
       "salary_min": 51000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "(ERP) Software Developer (w/m/d)",
@@ -330,7 +330,7 @@
       "salary_min": 51000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "SAP Analytics Cloud Specialist (m/w/d)",
@@ -365,44 +365,7 @@
       "salary_min": 3267,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
-    },
-    {
-      "title": "Software Engineering - Summer Internships 2027 (m/f/x) / Upper Austria",
-      "company": "",
-      "location": "Linz, Hagenberg",
-      "country": "Austria",
-      "category": "Students and Recent Graduates",
-      "experience_level": "Early Careers",
-      "source": "dynatrace",
-      "url": "https://www.dynatrace.com/careers/jobs/1437649400/",
-      "match_details": {
-        "is_junior_level": true,
-        "is_software_dev": true,
-        "is_math_related": false,
-        "matched_keywords": [
-          "software",
-          "software engineering",
-          "recent graduates",
-          "students",
-          "intern",
-          "internship",
-          "thesis"
-        ],
-        "score": 5,
-        "is_relevant": true,
-        "graduate_tier": "graduate",
-        "required_years": null,
-        "experience_notes": [],
-        "excluded_reasons": []
-      },
-      "location_match": "linz_area",
-      "location_weight": 5,
-      "salary_text": "a monthly gross salary of \u00e2\u0082\u00ac2,139 for HTL studen",
-      "salary_min": 2139,
-      "is_new": false,
-      "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Digitalization & AI Solution Consultant (m/w/d)",
@@ -444,7 +407,7 @@
       "salary_min": 41000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Talente f\u00fcr unser Trainee-Programm - Sales & Marketing (w/m/d) - Vollzeit",
@@ -487,27 +450,25 @@
       "salary_min": 47500,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
-      "title": "Fellow (m/w/d) im TFA Social Leadership Programm",
-      "company": "Teach For Austria Ober\u00f6sterreich",
-      "location": "Linz, \u00d6sterreich +",
+      "title": "DevOps Engineer (f/m/d)",
+      "company": "",
+      "location": "Vienna",
       "country": "Austria",
-      "category": "Development / Software / IT",
+      "category": "AI:AT - AI FACTORY AUSTRIA",
       "experience_level": "",
-      "source": "jku",
-      "url": "https://jobboerse.jku.at/job/fellow-mwd-im-tfa-social-leadership-programm-6299",
+      "source": "ait",
+      "url": "https://jobs.ait.ac.at/Job/274913",
       "match_details": {
         "is_junior_level": true,
         "is_software_dev": true,
         "is_math_related": false,
         "matched_keywords": [
-          "software",
-          "it",
-          "trainee",
-          "hochschulabsolvent",
-          "quereinsteiger"
+          "devops",
+          "ai",
+          "bachelor"
         ],
         "score": 5,
         "is_relevant": true,
@@ -516,13 +477,45 @@
         "experience_notes": [],
         "excluded_reasons": []
       },
+      "location_match": "vienna_area",
+      "location_weight": 4,
+      "salary_text": "",
+      "salary_min": null,
+      "is_new": true,
+      "first_seen": "2026-12-07T21:28:20.910088+00:00",
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
+    },
+    {
+      "title": "IT- und Infrastruktur-Management",
+      "company": "",
+      "location": "Linz, \u00d6sterreich",
+      "country": "Austria",
+      "category": "Informationstechnologie",
+      "experience_level": "Mitarbeiter:in/ Festangestellte:r",
+      "source": "voestalpine",
+      "url": "https://jobs.voestalpine.com/index.php?ac=jobad&id=22200",
+      "match_details": {
+        "is_junior_level": true,
+        "is_software_dev": true,
+        "is_math_related": false,
+        "matched_keywords": [
+          "it",
+          "intern"
+        ],
+        "score": 4,
+        "is_relevant": true,
+        "graduate_tier": "graduate",
+        "required_years": null,
+        "experience_notes": [],
+        "excluded_reasons": []
+      },
       "location_match": "linz_area",
       "location_weight": 5,
-      "salary_text": "iduellem Coaching im Wert von 25.000 Euro (Pers\u00f6nli",
-      "salary_min": 25000,
-      "is_new": false,
-      "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "salary_text": "diesen Arbeitsplatz betr\u00e4gt \u20ac 3.467,53 brutto (14 mal",
+      "salary_min": 3467.53,
+      "is_new": true,
+      "first_seen": "2026-12-07T21:28:20.910088+00:00",
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Junior Solution Engineer Automation (m/w/d)",
@@ -554,7 +547,7 @@
       "salary_min": 3467.53,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Network Security Specialist IT/OT-Segmentierung (m/w/d)",
@@ -586,41 +579,7 @@
       "salary_min": 4611,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
-    },
-    {
-      "title": "Divisional Data & AI Management",
-      "company": "",
-      "location": "Krems an der Donau, Linz, \u00d6sterreich",
-      "country": "Austria",
-      "category": "Informationstechnologie",
-      "experience_level": "Mitarbeiter:in/ Festangestellte:r",
-      "source": "voestalpine",
-      "url": "https://jobs.voestalpine.com/index.php?ac=jobad&id=21911",
-      "match_details": {
-        "is_junior_level": true,
-        "is_software_dev": true,
-        "is_math_related": false,
-        "matched_keywords": [
-          "ai",
-          "lehre"
-        ],
-        "score": 4,
-        "is_relevant": true,
-        "graduate_tier": "graduate",
-        "required_years": 3,
-        "experience_notes": [
-          "vague experience requirement (Mehrj\u00e4hrige) -> ~3 years"
-        ],
-        "excluded_reasons": []
-      },
-      "location_match": "linz_area",
-      "location_weight": 5,
-      "salary_text": "n ein Jahresbruttogehalt ab \u20ac 120.000,00 zuz\u00fcglich vari",
-      "salary_min": 120000,
-      "is_new": false,
-      "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "PhD/Doktorand:innen-Stelle im Bereich Model-Based Cybersecurity Engineering und KI (m/w/d)",
@@ -651,9 +610,9 @@
       "location_weight": 5,
       "salary_text": "Vollzeit + | Keine Angaben | 51.000\u20ac bis 60.000\u20ac p",
       "salary_min": 51000,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-11-30T20:53:09.604215+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "C# Projektleiter (w/m/d)",
@@ -685,39 +644,7 @@
       "salary_min": 51000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
-    },
-    {
-      "title": "Junior Research Engineer (w/m/d) Modellierung und Simulation des Stromsystems der Zukunft",
-      "company": "",
-      "location": "Wien",
-      "country": "Austria",
-      "category": "CENTER FOR ENERGY",
-      "experience_level": "",
-      "source": "ait",
-      "url": "https://jobs.ait.ac.at/Job/273764",
-      "match_details": {
-        "is_junior_level": true,
-        "is_software_dev": false,
-        "is_math_related": true,
-        "matched_keywords": [
-          "simulation",
-          "junior"
-        ],
-        "score": 4,
-        "is_relevant": true,
-        "graduate_tier": "graduate",
-        "required_years": null,
-        "experience_notes": [],
-        "excluded_reasons": []
-      },
-      "location_match": "vienna_area",
-      "location_weight": 4,
-      "salary_text": "Kollektivvertrag betr\u00e4gt EUR 56.784--. Das aktuell",
-      "salary_min": 56784,
-      "is_new": true,
-      "first_seen": "2026-11-30T20:53:09.604215+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Junior Scientist (f/m/d) for Sensing Algorithms in 5G/6G Wireless Networks",
@@ -749,7 +676,39 @@
       "salary_min": null,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
+    },
+    {
+      "title": "Junior Research Engineer (w/m/d) Modellierung und Simulation des Stromsystems der Zukunft",
+      "company": "",
+      "location": "Wien",
+      "country": "Austria",
+      "category": "CENTER FOR ENERGY",
+      "experience_level": "",
+      "source": "ait",
+      "url": "https://jobs.ait.ac.at/Job/273764",
+      "match_details": {
+        "is_junior_level": true,
+        "is_software_dev": false,
+        "is_math_related": true,
+        "matched_keywords": [
+          "simulation",
+          "junior"
+        ],
+        "score": 4,
+        "is_relevant": true,
+        "graduate_tier": "graduate",
+        "required_years": null,
+        "experience_notes": [],
+        "excluded_reasons": []
+      },
+      "location_match": "vienna_area",
+      "location_weight": 4,
+      "salary_text": "Kollektivvertrag betr\u00e4gt EUR 56.784--. Das aktuell",
+      "salary_min": 56784,
+      "is_new": false,
+      "first_seen": "2026-11-30T20:53:09.604215+00:00",
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Working Student (f/m/d) (Part-Time: 20 h / week)",
@@ -782,7 +741,7 @@
       "salary_min": null,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "AI Innovation & Solution Engineer (f/m/d)",
@@ -816,7 +775,44 @@
       "salary_min": null,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
+    },
+    {
+      "title": "Junior SAP Application Specialist (m/w/d) - befristet",
+      "company": "",
+      "location": "Wien, \u00d6sterreich",
+      "country": "Austria",
+      "category": "Informationstechnologie",
+      "experience_level": "Mitarbeiter:in/ Festangestellte:r",
+      "source": "voestalpine",
+      "url": "https://jobs.voestalpine.com/index.php?ac=jobad&id=22164",
+      "match_details": {
+        "is_junior_level": true,
+        "is_software_dev": true,
+        "is_math_related": false,
+        "matched_keywords": [
+          "sap",
+          "junior",
+          "lehre"
+        ],
+        "score": 4,
+        "is_relevant": true,
+        "graduate_tier": "graduate",
+        "required_years": 1,
+        "experience_notes": [
+          "requires ~2 years (2 Jahre Berufserfahrung)",
+          "requires ~2 years (2 Jahre Berufserfahrung)",
+          "requires 1\u20132 Jahre years"
+        ],
+        "excluded_reasons": []
+      },
+      "location_match": "vienna_area",
+      "location_weight": 4,
+      "salary_text": "diesen Arbeitsplatz betr\u00e4gt \u20ac 3.467,53 brutto (14 mal",
+      "salary_min": 3467.53,
+      "is_new": true,
+      "first_seen": "2026-12-07T21:28:20.910088+00:00",
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "SAP SuccessFactors Inhouse Consultant (m/w/d) \u2013 Talent, Succession & Development, Foundation",
@@ -850,7 +846,7 @@
       "salary_min": 3586.73,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Corporate IT Operational Excellence Manager:in",
@@ -884,7 +880,7 @@
       "salary_min": 3983.69,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "IT Consultant - Fabasoft Approve (w/m/d)",
@@ -916,7 +912,7 @@
       "salary_min": 51000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Mitarbeiter:in im Konstruktionsbereich mit Schwerpunkt Bibliothekspflege, IT-Support und Entwicklung",
@@ -949,27 +945,28 @@
       "salary_min": 3396.21,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
-      "title": "Mitarbeiter:in Forschung & Entwicklung Lagertechnik",
-      "company": "",
-      "location": "Krems an der Donau, \u00d6sterreich",
+      "title": "Scientist Data Management (m/w/d)",
+      "company": "Digital Factory Vorarlberg GmbH",
+      "location": "Hochschulstra\u00dfe 1, 6850 Dornbirn, \u00d6sterreich",
       "country": "Austria",
-      "category": "Technik / Ingenieurswesen",
-      "experience_level": "Mitarbeiter:in/ Festangestellte:r",
-      "source": "voestalpine",
-      "url": "https://jobs.voestalpine.com/index.php?ac=jobad&id=22160",
+      "category": "Development / Software / IT",
+      "experience_level": "",
+      "source": "jku",
+      "url": "https://jobboerse.jku.at/job/scientist-data-management-mwd-7112",
       "match_details": {
         "is_junior_level": true,
         "is_software_dev": true,
         "is_math_related": false,
         "matched_keywords": [
-          "entwicklung",
-          "lehre",
-          "intern"
+          "software",
+          "it",
+          "phd",
+          "doktorat"
         ],
-        "score": 4,
+        "score": 5,
         "is_relevant": true,
         "graduate_tier": "graduate",
         "required_years": null,
@@ -978,11 +975,11 @@
       },
       "location_match": "austria",
       "location_weight": 2,
-      "salary_text": "iebene Stelle im Bereich ab \u20ac 4.200,00 brutto (14 mal",
-      "salary_min": 4200,
+      "salary_text": "| Vollzeit | Keine Angaben | 71.000\u20ac bis 80.000\u20ac p",
+      "salary_min": 71000,
       "is_new": true,
-      "first_seen": "2026-11-30T20:53:09.604215+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "first_seen": "2026-12-07T21:28:20.910088+00:00",
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Projektmanager:in f\u00fcr Innovation: Planung, Logistik & KI - befristet",
@@ -1014,9 +1011,41 @@
       "location_weight": 2,
       "salary_text": "einschl\u00e4gigen Masterstudium \u20ac 4.539,31 brutto (14 mal",
       "salary_min": 4539.31,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-11-30T20:53:09.604215+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
+    },
+    {
+      "title": "Mitarbeiter:in Forschung & Entwicklung Lagertechnik",
+      "company": "",
+      "location": "Krems an der Donau, \u00d6sterreich",
+      "country": "Austria",
+      "category": "Technik / Ingenieurswesen",
+      "experience_level": "Mitarbeiter:in/ Festangestellte:r",
+      "source": "voestalpine",
+      "url": "https://jobs.voestalpine.com/index.php?ac=jobad&id=22160",
+      "match_details": {
+        "is_junior_level": true,
+        "is_software_dev": true,
+        "is_math_related": false,
+        "matched_keywords": [
+          "entwicklung",
+          "intern"
+        ],
+        "score": 4,
+        "is_relevant": true,
+        "graduate_tier": "graduate",
+        "required_years": null,
+        "experience_notes": [],
+        "excluded_reasons": []
+      },
+      "location_match": "austria",
+      "location_weight": 2,
+      "salary_text": "iebene Stelle im Bereich ab \u20ac 4.200,00 brutto (14 mal",
+      "salary_min": 4200,
+      "is_new": false,
+      "first_seen": "2026-11-30T20:53:09.604215+00:00",
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Lehre Mechatronik / Automatisierungstechnik / Robotik",
@@ -1049,7 +1078,7 @@
       "salary_min": 1093.49,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Data Scientist (m/w/d)",
@@ -1081,7 +1110,39 @@
       "salary_min": 3882.79,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
+    },
+    {
+      "title": "IT-Manager:in Competence Unit Digital Track Solutions",
+      "company": "",
+      "location": "Zeltweg, \u00d6sterreich",
+      "country": "Austria",
+      "category": "Informationstechnologie",
+      "experience_level": "Mitarbeiter:in/ Festangestellte:r",
+      "source": "voestalpine",
+      "url": "https://jobs.voestalpine.com/index.php?ac=jobad&id=22203",
+      "match_details": {
+        "is_junior_level": true,
+        "is_software_dev": true,
+        "is_math_related": false,
+        "matched_keywords": [
+          "it",
+          "lehre"
+        ],
+        "score": 3,
+        "is_relevant": true,
+        "graduate_tier": "graduate",
+        "required_years": null,
+        "experience_notes": [],
+        "excluded_reasons": []
+      },
+      "location_match": "austria",
+      "location_weight": 2,
+      "salary_text": "diesen Arbeitsplatz betr\u00e4gt \u20ac 3.882,79 brutto (14 mal",
+      "salary_min": 3882.79,
+      "is_new": true,
+      "first_seen": "2026-12-07T21:28:20.910088+00:00",
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Linux System Engineer for RDT solutions",
@@ -1113,7 +1174,7 @@
       "salary_min": 3500,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "System Engineer - Linux/VoIP Applications",
@@ -1145,7 +1206,7 @@
       "salary_min": 4000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "System Engineer \u2013 Voice & Linux Systems",
@@ -1177,7 +1238,7 @@
       "salary_min": null,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "IT Consultant \u2013 Public Sector (f/m/d)",
@@ -1211,7 +1272,7 @@
       "salary_min": null,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Full Stack Developer C# / Vue.js \u2013 Fokus Backend",
@@ -1249,7 +1310,7 @@
       "salary_min": 55545.69,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Software Developer \u2013 AI Focus (f/m/d)",
@@ -1285,7 +1346,40 @@
       "salary_min": 4000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
+    },
+    {
+      "title": "Software Developer Productional Tools",
+      "company": "",
+      "location": "Wels, Austria",
+      "country": "Austria",
+      "category": "Development / Software / IT",
+      "experience_level": "Experienced Professionals",
+      "source": "tgw",
+      "url": "https://www.tgw-group.com/en/career/jobs/detail/software-developer-productional-tools-1190/",
+      "match_details": {
+        "is_junior_level": false,
+        "is_software_dev": true,
+        "is_math_related": false,
+        "matched_keywords": [
+          "software",
+          "developer",
+          "it"
+        ],
+        "score": 4,
+        "is_relevant": true,
+        "graduate_tier": "possible",
+        "required_years": null,
+        "experience_notes": [],
+        "excluded_reasons": []
+      },
+      "location_match": "linz_area",
+      "location_weight": 5,
+      "salary_text": "esch\u00e4ftigung betr\u00e4gt pro Jahr 55.624 Euro . WE ARE",
+      "salary_min": 55624,
+      "is_new": true,
+      "first_seen": "2026-12-07T21:28:20.910088+00:00",
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Software Developer",
@@ -1322,7 +1416,7 @@
       "salary_min": 48450.39,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Data and AI Manager",
@@ -1357,7 +1451,7 @@
       "salary_min": 56821.48,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "IT Support Specialist - Application & Software",
@@ -1392,42 +1486,7 @@
       "salary_min": 42055.15,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
-    },
-    {
-      "title": "MES Software Engineer - Schwerpunkt ABAP OO Development (m/w/d)",
-      "company": "",
-      "location": "Linz, Wien, \u00d6sterreich",
-      "country": "Austria",
-      "category": "Informationstechnologie",
-      "experience_level": "Mitarbeiter:in/ Festangestellte:r",
-      "source": "voestalpine",
-      "url": "https://jobs.voestalpine.com/index.php?ac=jobad&id=21369",
-      "match_details": {
-        "is_junior_level": false,
-        "is_software_dev": true,
-        "is_math_related": false,
-        "matched_keywords": [
-          "software",
-          "abap",
-          "software engineer"
-        ],
-        "score": 4,
-        "is_relevant": true,
-        "graduate_tier": "possible",
-        "required_years": 3,
-        "experience_notes": [
-          "vague experience requirement (Mehrj\u00e4hrige) -> ~3 years"
-        ],
-        "excluded_reasons": []
-      },
-      "location_match": "linz_area",
-      "location_weight": 5,
-      "salary_text": "diesen Arbeitsplatz betr\u00e4gt \u20ac 3.954,00 brutto (14 mal",
-      "salary_min": 3954,
-      "is_new": false,
-      "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "ABAP Software Engineer mit Schwerpunkt Vertriebslogistik (m/w/d)",
@@ -1462,7 +1521,7 @@
       "salary_min": 4000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Software Engineer \u2013 Content Services (f/m/d)",
@@ -1495,7 +1554,7 @@
       "salary_min": 4000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Data Analyst Supply Chain Management (m/w/d)",
@@ -1528,7 +1587,7 @@
       "salary_min": null,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Angular Entwickler (w/m/d)",
@@ -1561,7 +1620,7 @@
       "salary_min": 41000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Release Manager",
@@ -1595,7 +1654,7 @@
       "salary_min": 5000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Functional Safety Manager",
@@ -1627,9 +1686,9 @@
       "location_weight": 5,
       "salary_text": "l-time employment per year is 49.412 Euro . WE ARE",
       "salary_min": 49412,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-11-30T20:53:09.604215+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Software Developer \u2013 Focus on Trainings",
@@ -1664,7 +1723,7 @@
       "salary_min": 49468.37,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Project Manager",
@@ -1698,7 +1757,7 @@
       "salary_min": 55535.5,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Development Engineer for Mechatronic Products",
@@ -1732,7 +1791,7 @@
       "salary_min": 56681.88,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Manager of Software Tools - Smart Mechatronics",
@@ -1766,7 +1825,7 @@
       "salary_min": 63425.62,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Project Manager Focus Software",
@@ -1798,7 +1857,7 @@
       "salary_min": 54253.6,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Mechatronics Development Engineer specialising in product maintenance",
@@ -1830,7 +1889,7 @@
       "salary_min": 50350.83,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "IT Specialist \u2013 Software Development & Data Warehousing (all genders)",
@@ -1860,9 +1919,9 @@
       "location_weight": 5,
       "salary_text": "a minimum gross salary of EUR 4.056 (paid 14 times",
       "salary_min": 4056,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-11-30T20:53:09.604215+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "IT Support Engineer (m/f/x)",
@@ -1892,9 +1951,9 @@
       "location_weight": 5,
       "salary_text": "",
       "salary_min": null,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-11-30T20:53:09.604215+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Account Manager mit Entwicklungsperspektive f\u00fcr die Automotive Branche(w/m/d) - Vollzeit",
@@ -1926,7 +1985,7 @@
       "salary_min": null,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Installation Specialist - Mechanical Engineering / Automation Technology",
@@ -1960,7 +2019,7 @@
       "salary_min": 49467.36,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Process & IT Consultant",
@@ -1993,7 +2052,7 @@
       "salary_min": 55542.63,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Solution Developer",
@@ -2024,9 +2083,9 @@
       "location_weight": 5,
       "salary_text": "l-time employment per year is 55.625 Euro. WE ARE L",
       "salary_min": 55625,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-11-30T20:53:09.604215+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Product Manager Automation Architecture Conveyor Technology",
@@ -2057,7 +2116,7 @@
       "salary_min": 54253.6,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Digitalization and IT Specialist",
@@ -2092,7 +2151,7 @@
       "salary_min": 49332.85,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Full-Stack Developer (C# / Vue.js) \u2013 Focus on Back-end",
@@ -2129,7 +2188,7 @@
       "salary_min": 5000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Program Manager SAP Rollouts & Integration (all genders)",
@@ -2162,7 +2221,7 @@
       "salary_min": 5000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Strategic Purchaser (all genders)",
@@ -2195,7 +2254,69 @@
       "salary_min": null,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
+    },
+    {
+      "title": "Prozess- und IT-Berater:in",
+      "company": "",
+      "location": "Linz, \u00d6sterreich",
+      "country": "Austria",
+      "category": "Informationstechnologie",
+      "experience_level": "Mitarbeiter:in/ Festangestellte:r",
+      "source": "voestalpine",
+      "url": "https://jobs.voestalpine.com/index.php?ac=jobad&id=22227",
+      "match_details": {
+        "is_junior_level": false,
+        "is_software_dev": true,
+        "is_math_related": false,
+        "matched_keywords": [
+          "it"
+        ],
+        "score": 2,
+        "is_relevant": true,
+        "graduate_tier": "possible",
+        "required_years": null,
+        "experience_notes": [],
+        "excluded_reasons": []
+      },
+      "location_match": "linz_area",
+      "location_weight": 5,
+      "salary_text": "diesen Arbeitsplatz betr\u00e4gt \u20ac 3.467,53 (14 mal p.a.).",
+      "salary_min": 3467.53,
+      "is_new": true,
+      "first_seen": "2026-12-07T21:28:20.910088+00:00",
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
+    },
+    {
+      "title": "Researcher:in in F&E",
+      "company": "",
+      "location": "Linz, \u00d6sterreich",
+      "country": "Austria",
+      "category": "Forschung und Entwicklung",
+      "experience_level": "Mitarbeiter:in/ Festangestellte:r",
+      "source": "voestalpine",
+      "url": "https://jobs.voestalpine.com/index.php?ac=jobad&id=22211",
+      "match_details": {
+        "is_junior_level": false,
+        "is_software_dev": true,
+        "is_math_related": false,
+        "matched_keywords": [
+          "entwicklung"
+        ],
+        "score": 2,
+        "is_relevant": true,
+        "graduate_tier": "possible",
+        "required_years": null,
+        "experience_notes": [],
+        "excluded_reasons": []
+      },
+      "location_match": "linz_area",
+      "location_weight": 5,
+      "salary_text": "diesen Arbeitsplatz betr\u00e4gt \u20ac 4.539,31 brutto (14 mal",
+      "salary_min": 4539.31,
+      "is_new": true,
+      "first_seen": "2026-12-07T21:28:20.910088+00:00",
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Solution Manager:in IT",
@@ -2228,7 +2349,7 @@
       "salary_min": 4061,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Solution Engineer Automation - MBI (m/w/d)",
@@ -2259,7 +2380,7 @@
       "salary_min": 4539.31,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Solution Engineer Automation (m/w/d)",
@@ -2290,7 +2411,7 @@
       "salary_min": 3467.53,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Solution Manager:in SAP Authorizations",
@@ -2323,7 +2444,7 @@
       "salary_min": 4611,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Solution Manager:in SAP FI/CO \u2013 Schwerpunkt Controlling",
@@ -2356,7 +2477,7 @@
       "salary_min": 4611,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Cybersecurity Architekt:in",
@@ -2389,7 +2510,7 @@
       "salary_min": 4061,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "SAP Inhouse Consultant SD (m/w/d)",
@@ -2422,7 +2543,7 @@
       "salary_min": 3267,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Inhouse SAP TM Consultant (m/w/d)",
@@ -2455,7 +2576,7 @@
       "salary_min": 3954,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "IT Consultant Digitaler Vertrieb (m/w/d)",
@@ -2489,7 +2610,7 @@
       "salary_min": 4000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "IT Consultant - Fabasoft Approve (f/m/d)",
@@ -2520,7 +2641,38 @@
       "salary_min": 4000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
+    },
+    {
+      "title": "IT Consultant \u2013 Fabasoft Contracts (f/m/d)",
+      "company": "",
+      "location": "Linz",
+      "country": "Austria",
+      "category": "Project Management",
+      "experience_level": "",
+      "source": "fabasoft",
+      "url": "https://www.fabasoft.com/en/career/jobs/it-consultant-fabasoft-contracts",
+      "match_details": {
+        "is_junior_level": false,
+        "is_software_dev": true,
+        "is_math_related": false,
+        "matched_keywords": [
+          "it"
+        ],
+        "score": 2,
+        "is_relevant": true,
+        "graduate_tier": "possible",
+        "required_years": null,
+        "experience_notes": [],
+        "excluded_reasons": []
+      },
+      "location_match": "linz_area",
+      "location_weight": 5,
+      "salary_text": "e-average salary (approx. EUR 4,000 gross per mont",
+      "salary_min": 4000,
+      "is_new": true,
+      "first_seen": "2026-12-07T21:28:20.910088+00:00",
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "IT-Projektmanager (m/w/d)",
@@ -2558,9 +2710,9 @@
       "location_weight": 5,
       "salary_text": "ahresbruttofixgehalt zwischen 65.000 \u20ac und 85.000 \u20ac",
       "salary_min": 65000,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-11-30T20:53:09.604215+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Backend Engineer (Python),AI Engineering: Agent Foundations",
@@ -2593,7 +2745,7 @@
       "salary_min": null,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Backend Engineer (Ruby), AI Engineering: AI Catalog",
@@ -2626,7 +2778,7 @@
       "salary_min": null,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Presales Solution Designer AI (w/m/d)",
@@ -2660,7 +2812,7 @@
       "salary_min": 75000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Presales Solution Designer Cyber Security (w/m/d)",
@@ -2694,39 +2846,7 @@
       "salary_min": 75000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
-    },
-    {
-      "title": "Cyber Security Manager (all genders)",
-      "company": "FREQUENTIS AG",
-      "location": "Vienna",
-      "country": "Austria",
-      "category": "Group-IT",
-      "experience_level": "",
-      "source": "frequentis",
-      "url": "https://jobs.frequentis.com/careers/JobDetail/VIE-Cyber-Security-Compliance-Specialist-all-genders/3727",
-      "match_details": {
-        "is_junior_level": false,
-        "is_software_dev": true,
-        "is_math_related": false,
-        "matched_keywords": [
-          "it",
-          "cyber security"
-        ],
-        "score": 3,
-        "is_relevant": true,
-        "graduate_tier": "possible",
-        "required_years": null,
-        "experience_notes": [],
-        "excluded_reasons": []
-      },
-      "location_match": "vienna_area",
-      "location_weight": 4,
-      "salary_text": "reement minimum salary of EUR 41,678 gross per year",
-      "salary_min": 41678,
-      "is_new": true,
-      "first_seen": "2026-11-30T20:53:09.604215+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Software Developer (all genders)",
@@ -2760,41 +2880,7 @@
       "salary_min": 55356,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
-    },
-    {
-      "title": "Data Engineer (w/m/d)",
-      "company": "Wien Energie",
-      "location": "Wien Energie Unternehmenszentrale, Thomas-Klestil-Platz 14, 1030 Wien",
-      "country": "Austria",
-      "category": "IT Daten & KI",
-      "experience_level": "Midlevel / mehrj\u00e4hrige Berufserfahrung",
-      "source": "wien_energie",
-      "url": "https://jobs.wienerstadtwerke.at/de/p/WienEnergie/jobs/28453/data-engineer-wmd",
-      "match_details": {
-        "is_junior_level": false,
-        "is_software_dev": true,
-        "is_math_related": false,
-        "matched_keywords": [
-          "it",
-          "data engineer"
-        ],
-        "score": 3,
-        "is_relevant": true,
-        "graduate_tier": "possible",
-        "required_years": 3,
-        "experience_notes": [
-          "vague experience requirement (mehrj\u00e4hrige) -> ~3 years"
-        ],
-        "excluded_reasons": []
-      },
-      "location_match": "vienna_area",
-      "location_weight": 4,
-      "salary_text": "wir ein Mindestgehalt von EUR 4.155,24 brutto pro Mon",
-      "salary_min": 4155.24,
-      "is_new": false,
-      "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Produktmanager:in zentrak Infrastruktur Monitoring Software",
@@ -2827,7 +2913,7 @@
       "salary_min": 4539.31,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Software Engineer - K8s Operator",
@@ -2859,41 +2945,9 @@
       "location_weight": 3,
       "salary_text": "",
       "salary_min": null,
-      "is_new": true,
-      "first_seen": "2026-11-30T20:53:09.604215+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
-    },
-    {
-      "title": "Backend Engineer (Ruby), Plan: Spec-Driven Development",
-      "company": "GitLab",
-      "location": "Remote, United Kingdom",
-      "country": "United Kingdom",
-      "category": "",
-      "experience_level": "",
-      "source": "gitlab",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8682860002",
-      "match_details": {
-        "is_junior_level": false,
-        "is_software_dev": true,
-        "is_math_related": false,
-        "matched_keywords": [
-          "ruby",
-          "backend"
-        ],
-        "score": 3,
-        "is_relevant": true,
-        "graduate_tier": "possible",
-        "required_years": null,
-        "experience_notes": [],
-        "excluded_reasons": []
-      },
-      "location_match": "remote_eu",
-      "location_weight": 3,
-      "salary_text": "",
-      "salary_min": null,
       "is_new": false,
-      "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "first_seen": "2026-11-30T20:53:09.604215+00:00",
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Data Scientist, Enterprise Analytics",
@@ -2927,41 +2981,9 @@
       "location_weight": 3,
       "salary_text": "",
       "salary_min": null,
-      "is_new": true,
-      "first_seen": "2026-11-30T20:53:09.604215+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
-    },
-    {
-      "title": "Fullstack Engineer, Source Code: Repository Services (Ruby)",
-      "company": "GitLab",
-      "location": "Remote, United Kingdom",
-      "country": "United Kingdom",
-      "category": "",
-      "experience_level": "",
-      "source": "gitlab",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8912709002",
-      "match_details": {
-        "is_junior_level": false,
-        "is_software_dev": true,
-        "is_math_related": false,
-        "matched_keywords": [
-          "ruby",
-          "fullstack"
-        ],
-        "score": 3,
-        "is_relevant": true,
-        "graduate_tier": "possible",
-        "required_years": null,
-        "experience_notes": [],
-        "excluded_reasons": []
-      },
-      "location_match": "remote_eu",
-      "location_weight": 3,
-      "salary_text": ". United States Salary Range $115,200 - $194,400 USD",
-      "salary_min": 115200,
       "is_new": false,
-      "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "first_seen": "2026-11-30T20:53:09.604215+00:00",
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Intermediate Software Engineer, Security Factory: Vulnerability Management",
@@ -2993,7 +3015,7 @@
       "salary_min": null,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Presales Solution Designer f\u00fcr ICT-L\u00f6sungen (w/m/d)",
@@ -3024,9 +3046,9 @@
       "location_weight": 4,
       "salary_text": "wir ein Jahresbruttogehalt ab 75.000\u20ac (All-in, inkl",
       "salary_min": 75000,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-11-30T20:53:09.604215+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Presales Solution Designer (w/m/d) mit Hauptfokus Microsoft M365",
@@ -3057,9 +3079,9 @@
       "location_weight": 4,
       "salary_text": "wir ein Jahresbruttogehalt ab 75.000\u20ac (All-in, inkl",
       "salary_min": 75000,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-11-30T20:53:09.604215+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "ICT Sales - AI (w/m/d)",
@@ -3090,7 +3112,7 @@
       "salary_min": 95000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "ICT Sales - IT Services (w/m/d)",
@@ -3123,7 +3145,7 @@
       "salary_min": 95000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "ICT Sales Cybersecurity (w/m/d)",
@@ -3154,7 +3176,7 @@
       "salary_min": 95000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Business Developer*in - B2B E-Mobility",
@@ -3188,9 +3210,9 @@
       "location_weight": 4,
       "salary_text": "wir ein Mindestgehalt von EUR 4.672,30 brutto pro Mon",
       "salary_min": 4672.3,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-11-30T20:53:09.604215+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "CRM Manager*in mit Fokus B2B Sales",
@@ -3224,7 +3246,167 @@
       "salary_min": 4562.88,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
+    },
+    {
+      "title": "Data Architect (w/m/d)",
+      "company": "Wien Energie",
+      "location": "Wien Energie Unternehmenszentrale, Thomas-Klestil-Platz 14, 1030 Wien",
+      "country": "Austria",
+      "category": "IT Daten & KI, IT Softwareentwicklung & Architektur",
+      "experience_level": "Midlevel / mehrj\u00e4hrige Berufserfahrung",
+      "source": "wien_energie",
+      "url": "https://jobs.wienerstadtwerke.at/de/p/WienEnergie/jobs/28543/data-architect-wmd",
+      "match_details": {
+        "is_junior_level": false,
+        "is_software_dev": true,
+        "is_math_related": false,
+        "matched_keywords": [
+          "it"
+        ],
+        "score": 2,
+        "is_relevant": true,
+        "graduate_tier": "possible",
+        "required_years": 3,
+        "experience_notes": [
+          "requires ~5 years (f\u00fcnf Jahre Berufserfahrung)",
+          "vague experience requirement (mehrj\u00e4hrige) -> ~3 years"
+        ],
+        "excluded_reasons": []
+      },
+      "location_match": "vienna_area",
+      "location_weight": 4,
+      "salary_text": "wir ein Mindestgehalt von EUR 4.672,30 brutto pro Mon",
+      "salary_min": 4672.3,
+      "is_new": true,
+      "first_seen": "2026-12-07T21:28:20.910088+00:00",
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
+    },
+    {
+      "title": "Researcher Softwarearchitekturen & Datenmanagement (m/w/d)",
+      "company": "Digital Factory Vorarlberg GmbH",
+      "location": "Hochschulstra\u00dfe 1, 6850 Dornbirn, \u00d6sterreich",
+      "country": "Austria",
+      "category": "Development / Software / IT",
+      "experience_level": "",
+      "source": "jku",
+      "url": "https://jobboerse.jku.at/job/researcher-softwarearchitekturen-datenmanagement-mwd-7111",
+      "match_details": {
+        "is_junior_level": false,
+        "is_software_dev": true,
+        "is_math_related": false,
+        "matched_keywords": [
+          "software",
+          "it"
+        ],
+        "score": 3,
+        "is_relevant": true,
+        "graduate_tier": "possible",
+        "required_years": null,
+        "experience_notes": [],
+        "excluded_reasons": []
+      },
+      "location_match": "austria",
+      "location_weight": 2,
+      "salary_text": "| Vollzeit | Keine Angaben | 51.000\u20ac bis 60.000\u20ac p",
+      "salary_min": 51000,
+      "is_new": true,
+      "first_seen": "2026-12-07T21:28:20.910088+00:00",
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
+    },
+    {
+      "title": "Researcher Robotik und Simulation (m/w/d)",
+      "company": "Digital Factory Vorarlberg GmbH",
+      "location": "Hochschulstra\u00dfe 1, 6850 Dornbirn, \u00d6sterreich",
+      "country": "Austria",
+      "category": "Research",
+      "experience_level": "",
+      "source": "jku",
+      "url": "https://jobboerse.jku.at/job/researcher-robotik-und-simulation-mwd-7110",
+      "match_details": {
+        "is_junior_level": false,
+        "is_software_dev": true,
+        "is_math_related": true,
+        "matched_keywords": [
+          "robotik",
+          "simulation"
+        ],
+        "score": 3,
+        "is_relevant": true,
+        "graduate_tier": "possible",
+        "required_years": null,
+        "experience_notes": [],
+        "excluded_reasons": []
+      },
+      "location_match": "austria",
+      "location_weight": 2,
+      "salary_text": "| Vollzeit | Keine Angaben | 51.000\u20ac bis 60.000\u20ac p",
+      "salary_min": 51000,
+      "is_new": true,
+      "first_seen": "2026-12-07T21:28:20.910088+00:00",
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
+    },
+    {
+      "title": "Backend Engineer (Go), Primitives: Workflow Engine",
+      "company": "GitLab",
+      "location": "Remote, United Kingdom",
+      "country": "United Kingdom",
+      "category": "",
+      "experience_level": "",
+      "source": "gitlab",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8962191002",
+      "match_details": {
+        "is_junior_level": false,
+        "is_software_dev": true,
+        "is_math_related": false,
+        "matched_keywords": [
+          "backend"
+        ],
+        "score": 2,
+        "is_relevant": true,
+        "graduate_tier": "possible",
+        "required_years": null,
+        "experience_notes": [],
+        "excluded_reasons": []
+      },
+      "location_match": "remote_eu",
+      "location_weight": 3,
+      "salary_text": "",
+      "salary_min": null,
+      "is_new": true,
+      "first_seen": "2026-12-07T21:28:20.910088+00:00",
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
+    },
+    {
+      "title": "BackendEngineer, Source Code: Repository Services (Ruby)",
+      "company": "GitLab",
+      "location": "Remote, United Kingdom",
+      "country": "United Kingdom",
+      "category": "",
+      "experience_level": "",
+      "source": "gitlab",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8912709002",
+      "match_details": {
+        "is_junior_level": false,
+        "is_software_dev": true,
+        "is_math_related": false,
+        "matched_keywords": [
+          "ruby"
+        ],
+        "score": 2,
+        "is_relevant": true,
+        "graduate_tier": "possible",
+        "required_years": null,
+        "experience_notes": [],
+        "excluded_reasons": []
+      },
+      "location_match": "remote_eu",
+      "location_weight": 3,
+      "salary_text": ". United States Salary Range $115,200 - $194,400 USD",
+      "salary_min": 115200,
+      "is_new": false,
+      "first_seen": "2026-11-23T19:54:39.756499+00:00",
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Backend Engineer, Trusted Agentic Development",
@@ -3234,7 +3416,7 @@
       "category": "",
       "experience_level": "",
       "source": "gitlab",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8760233002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8935315002",
       "match_details": {
         "is_junior_level": false,
         "is_software_dev": true,
@@ -3253,9 +3435,9 @@
       "location_weight": 3,
       "salary_text": "Poland base salary range: z\u0142 248,000 - z\u0142 372,000 T",
       "salary_min": 248000,
-      "is_new": false,
-      "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "is_new": true,
+      "first_seen": "2026-12-07T21:28:20.910088+00:00",
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Intermediate Backend Engineer, Pipeline Authoring",
@@ -3286,7 +3468,7 @@
       "salary_min": 248000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "People Systems Engineer",
@@ -3317,7 +3499,7 @@
       "salary_min": null,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Software Development Manager",
@@ -3351,7 +3533,7 @@
       "salary_min": 5000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Presales Solution Designer - Unified Communication & Collaboration (w/m/d)",
@@ -3384,72 +3566,7 @@
       "salary_min": 80000,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
-    },
-    {
-      "title": "Business Development Manager (w/m/d) \u2013 Conversational AI",
-      "company": "A1 Telekom Austria AG",
-      "location": "Austria",
-      "country": "Austria",
-      "category": "Sales",
-      "experience_level": "Vollzeit",
-      "source": "a1",
-      "url": "https://jobs.a1.com/de/jobs/job/9286-business-development-manager-wmd-%e2%80%93-conversational-ai",
-      "match_details": {
-        "is_junior_level": false,
-        "is_software_dev": true,
-        "is_math_related": false,
-        "matched_keywords": [
-          "ai"
-        ],
-        "score": 2,
-        "is_relevant": true,
-        "graduate_tier": "possible",
-        "required_years": 3,
-        "experience_notes": [
-          "vague experience requirement (Mehrj\u00e4hrige) -> ~3 years"
-        ],
-        "excluded_reasons": []
-      },
-      "location_match": "austria",
-      "location_weight": 2,
-      "salary_text": "wir ein Jahresbruttogehalt ab 95.000 EUR (All-In, i",
-      "salary_min": 95000,
-      "is_new": false,
-      "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
-    },
-    {
-      "title": "DevOps System Engineer",
-      "company": "FREQUENTIS Solutions & Services s.r.o.",
-      "location": "Bratislava",
-      "country": "Slovakia",
-      "category": "Public Transport",
-      "experience_level": "",
-      "source": "frequentis",
-      "url": "https://jobs.frequentis.com/careers/JobDetail/FSS-DevOps-System-Engineer-PT/3632",
-      "match_details": {
-        "is_junior_level": false,
-        "is_software_dev": true,
-        "is_math_related": false,
-        "matched_keywords": [
-          "devops",
-          "system engineer"
-        ],
-        "score": 3,
-        "is_relevant": true,
-        "graduate_tier": "possible",
-        "required_years": null,
-        "experience_notes": [],
-        "excluded_reasons": []
-      },
-      "location_match": "eu_nearby",
-      "location_weight": 1,
-      "salary_text": "lary Monthly Gross Salary EUR 3600 Your individua",
-      "salary_min": 3600,
-      "is_new": false,
-      "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     },
     {
       "title": "Test Automation Engineer",
@@ -3482,7 +3599,7 @@
       "salary_min": 2600,
       "is_new": false,
       "first_seen": "2026-11-23T19:54:39.756499+00:00",
-      "last_seen": "2026-11-30T20:53:09.604215+00:00"
+      "last_seen": "2026-12-07T21:28:20.910088+00:00"
     }
   ]
 }
